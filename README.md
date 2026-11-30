@@ -1,3 +1,5 @@
+Live Link - https://weather-data-pipeline-zjqzz7tl7suedzxfepwsdb.streamlit.app/
+
 # Automated Weather Data Pipeline
 
 Daily ETL pipeline: **Open-Meteo API -> Python -> PostgreSQL (raw -> analytics) -> Power BI**, orchestrated by **Apache Airflow** in Docker.
